@@ -54,7 +54,7 @@ export function ContactSection() {
           <div className="flex flex-col gap-3.5">
             {contactActions.map((action) => (
               <a
-                className={`flex min-h-[68px] items-center justify-center gap-3 rounded-full px-6 text-center text-[1rem] font-extrabold text-[#fff] transition-colors md:text-[1.12rem] ${action.className}`}
+                className={`flex min-h-17 items-center justify-center gap-3 rounded-full px-6 text-center text-[1rem] font-extrabold text-white transition-colors md:text-[1.12rem] ${action.className}`}
                 href={action.href}
                 key={action.label}
                 rel="noreferrer"
