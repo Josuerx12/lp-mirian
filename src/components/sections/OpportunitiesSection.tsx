@@ -16,7 +16,7 @@ export function OpportunitiesSection() {
         inverted
         className="rotate-180 -bottom-16"
       />
-      <div className="mx-auto max-w-7xl">
+      <div className="mx-auto max-w-7xl" data-aos="fade-up">
         <h2 className="mx-auto max-w-204.75 text-center font-heading text-3xl font-extrabold tracking-[-0.035em] md:text-6xl">
           Experiência para defender
           <span className="block font-medium">

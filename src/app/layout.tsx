@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import "aos/dist/aos.css";
 import "./globals.css";
+import { AosInitializer } from "@/components/providers/AosInitializer";
 
 export const metadata: Metadata = {
   title: "Mirian | Movimento por um novo futuro",
@@ -14,7 +16,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="pt-BR">
-      <body>{children}</body>
+      <body>
+        <AosInitializer />
+        {children}
+      </body>
     </html>
   );
 }

@@ -24,7 +24,10 @@ export function RegionSection() {
       />
 
       <div className="relative z-10 mx-auto max-w-7xl">
-        <div className="mx-auto grid max-w-[900px] gap-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-8 lg:pt-[7.4%]">
+        <div
+          className="mx-auto grid max-w-[900px] gap-16 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-start md:gap-8 lg:pt-[7.4%]"
+          data-aos="fade-up"
+        >
           <figure className="relative mx-auto w-full max-w-[430px] pb-16 md:mx-0 md:pb-0">
             <Image
               alt="Vista aérea da Igreja Matriz e do centro de Porciúncula"

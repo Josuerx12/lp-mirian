@@ -8,7 +8,7 @@ export function HeroSection() {
       className="relative pt-60 pb-10 md:pt-40 md:pb-60 bg-[url('/assets/mobile/BG1.webp')] bg-cover bg-center md:bg-[url('/assets/web/BG1.webp')] overflow-hidden"
       id="início"
     >
-      <article className="max-w-7xl mt-60 mx-auto">
+      <article className="mx-auto mt-60 max-w-7xl" data-aos="fade-up">
         <div className="relative px-6 md:px-0 text-center max-w-159.7 md:translate-x-0 md:text-left">
           <Image
             alt="Deputada Estadual Mirian Porto 55333"

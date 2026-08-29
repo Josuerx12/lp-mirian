@@ -22,7 +22,10 @@ export function ContactSection() {
       id="contato"
     >
       <div className="mx-auto max-w-[940px]">
-        <div className="grid items-center gap-10 md:grid-cols-[330px_minmax(0,1fr)] md:gap-[76px]">
+        <div
+          className="grid items-center gap-10 md:grid-cols-[330px_minmax(0,1fr)] md:gap-[76px]"
+          data-aos="fade-up"
+        >
           <Image
             alt="Deputada Estadual Mirian Porto 55333"
             className="mx-auto h-auto w-full max-w-[310px]"
@@ -45,7 +48,10 @@ export function ContactSection() {
 
         <div className="mt-14 h-px w-full bg-[#c85498]" />
 
-        <div className="mt-12 grid items-center gap-9 md:grid-cols-[minmax(0,1fr)_468px] md:gap-12 md:px-4">
+        <div
+          className="mt-12 grid items-center gap-9 md:grid-cols-[minmax(0,1fr)_468px] md:gap-12 md:px-4"
+          data-aos="fade-up"
+        >
           <p className="mx-auto max-w-[390px] text-center text-[1rem] leading-[1.3] md:mx-0 md:text-left md:text-[1.12rem]">
             <strong className="font-extrabold">Acompanhe a campanha,</strong>{" "}
             conheça nossas propostas e participe dessa caminhada.

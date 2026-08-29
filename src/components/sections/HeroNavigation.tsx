@@ -1,7 +1,7 @@
 "use client";
 
 import { Menu, X } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { CandidateMark } from "@/components/ui/CandidateMark";
 
 const navItems = [
@@ -15,11 +15,27 @@ const navItems = [
 
 export function HeroNavigation() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => setIsScrolled(window.scrollY > 80);
+
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-    <header className="absolute inset-x-0 top-[3%] z-20">
-      <div className="relative mx-auto flex h-21 w-[80%] max-w-7xl items-center rounded-full bg-[#8e2177]/80 px-6 backdrop-blur-[2px] md:h-21 md:w-[73%] md:px-10">
-        <CandidateMark className="h-auto w-28 md:w-32" />
+    <header
+      className={`inset-x-0 z-[100] transition-[top] duration-500 ease-out ${isScrolled ? "fixed top-3" : "absolute top-[3%]"}`}
+    >
+      <div
+        className={`relative mx-auto flex max-w-7xl items-center rounded-full px-6 backdrop-blur-[6px] transition-[width,height,background-color,box-shadow] duration-500 ease-out md:px-10 ${isScrolled ? "h-16 w-[92%] bg-[#8e2177]/95 shadow-[0_12px_35px_rgba(28,49,131,0.3)] md:h-18 md:w-[78%]" : "h-21 w-[80%] bg-[#8e2177]/80 md:w-[73%]"}`}
+      >
+        <CandidateMark
+          className={`h-auto transition-[width] duration-500 ${isScrolled ? "w-24 md:w-28" : "w-28 md:w-32"}`}
+        />
 
         <nav className="ml-auto hidden items-center gap-2 text-[0.86rem] font-semibold tracking-wide text-white md:flex">
           {navItems.map((item, index) => (
@@ -38,7 +54,7 @@ export function HeroNavigation() {
         <button
           aria-label={isMenuOpen ? "Fechar menu" : "Abrir menu"}
           aria-expanded={isMenuOpen}
-          className="ml-auto grid size-14 place-items-center rounded-full bg-[#6d1c73] text-white md:hidden"
+          className="ml-auto grid size-10 place-items-center rounded-full bg-[#6d1c73] text-white md:hidden"
           onClick={() => setIsMenuOpen((open) => !open)}
           type="button"
         >

@@ -22,7 +22,10 @@ export function LeadershipSection() {
         width={4096}
       />
 
-      <div className="relative z-10 mx-auto max-w-7xl text-center">
+      <div
+        className="relative z-10 mx-auto max-w-7xl text-center"
+        data-aos="fade-up"
+      >
         <h2 className="mx-auto w-full font-heading text-[3.15rem] leading-[0.9] font-black tracking-[-0.035em] md:w-[720px]">
           <span className="block md:origin-center md:scale-x-[0.76] md:whitespace-nowrap md:text-[4.25rem]">
             Quem já governou conhece o

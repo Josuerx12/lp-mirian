@@ -8,7 +8,7 @@ export function HistorySection() {
       className="relative overflow-hidden bg-[linear-gradient(180deg,#1C3183_0%,#39328b_43%,#CD147C_100%)] px-5 pb-20 pt-20 md:px-8 md:pb-24 md:pt-20"
       id="mirian"
     >
-      <div className="mx-auto max-w-7xl font-body">
+      <div className="mx-auto max-w-7xl font-body" data-aos="fade-up">
         <h2 className="mx-auto max-w-[704px] w-full text-center font-heading text-[3rem] leading-[0.9] font-black tracking-[-0.035em] text-white md:text-[5.25rem]">
           <span className="block md:origin-center md:scale-x-[0.92] md:whitespace-nowrap">
             Uma história construída

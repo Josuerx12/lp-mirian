@@ -7,7 +7,10 @@ export function InteriorWorkSection() {
       id="interior"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
-        <div className="mx-auto grid items-center gap-14 md:grid-cols-[1fr_1.05fr] md:gap-16 lg:pt-[5%]">
+        <div
+          className="mx-auto grid items-center gap-14 md:grid-cols-[1fr_1.05fr] md:gap-16 lg:pt-[5%]"
+          data-aos="fade-up"
+        >
           <div className="max-w-[640px]">
             <h2 className="font-heading text-[3.2rem] leading-[0.98] font-black tracking-[-0.035em] text-white md:text-[4rem] md:leading-[1.05]">
               <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.92]">

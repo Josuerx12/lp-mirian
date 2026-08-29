@@ -16,7 +16,10 @@ export function WomenSection() {
     >
       <SectionDivider color="pink" position="top" inverted />
       <div className="mx-auto flex justify-center max-w-7xl">
-        <div className="mx-auto grid items-start gap-10 md:grid-cols-[469px_minmax(0,1fr)] md:gap-10">
+        <div
+          className="mx-auto grid items-start gap-10 md:grid-cols-[469px_minmax(0,1fr)] md:gap-10"
+          data-aos="fade-up"
+        >
           <figure className="relative mb-22 w-full md:mb-0">
             <div className="relative aspect-[469/684] overflow-hidden rounded-[18px]">
               <Image
