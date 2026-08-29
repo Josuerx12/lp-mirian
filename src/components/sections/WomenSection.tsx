@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SectionDivider } from "@/components/ui/SectionDivider";
 
 const womenHighlights = [
   "Mais oportunidade.",
@@ -10,10 +11,11 @@ const womenHighlights = [
 export function WomenSection() {
   return (
     <section
-      className="overflow-hidden  bg-[#bd1b72]  px-5 py-17 font-body text-white min-h-screen md:px-8 md:py-17"
+      className="relative z-10 min-h-screen overflow-visible bg-[#CD147C] px-5 py-17 font-body text-white md:px-8 md:py-17"
       id="mulheres"
     >
-      <div className="mx-auto max-w-7xl">
+      <SectionDivider color="pink" position="top" inverted />
+      <div className="mx-auto flex justify-center max-w-7xl">
         <div className="mx-auto grid items-start gap-10 md:grid-cols-[469px_minmax(0,1fr)] md:gap-10">
           <figure className="relative mb-22 w-full md:mb-0">
             <div className="relative aspect-[469/684] overflow-hidden rounded-[18px]">

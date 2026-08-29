@@ -1,6 +1,8 @@
+import { SectionDivider } from "../ui/SectionDivider";
+
 export function ResponsibilitySection() {
   return (
-    <section className="overflow-hidden bg-[url('/assets/mobile/BG8.webp')] bg-cover px-6 pt-[108%] pb-20 font-body text-white md:min-h-[clamp(850px,68.75vw,1080px)] md:bg-[url('/assets/web/BG8.webp')] md:px-8 md:pt-[7.5%] md:pb-16">
+    <section className="overflow-visible min-h-screen relative bg-[url('/assets/mobile/BG8.webp')] bg-cover px-6 pt-[108%] pb-20 font-body text-white md:min-h-[clamp(850px,68.75vw,1080px)] md:bg-[url('/assets/web/BG8.webp')] md:px-8 md:pt-[7.5%] md:pb-16">
       <div className="mx-auto flex max-w-7xl flex-col items-center">
         <div className="w-full max-w-245.25 text-center">
           <h2 className="font-heading text-[3.25rem] leading-[0.98] font-black tracking-[-0.035em] md:text-[4rem] md:leading-[1.04]">
@@ -54,6 +56,12 @@ export function ResponsibilitySection() {
           </p>
         </blockquote>
       </div>
+      <SectionDivider
+        color="pink"
+        position="bottom"
+        inverted
+        className="rotate-180 -bottom-16"
+      />
     </section>
   );
 }

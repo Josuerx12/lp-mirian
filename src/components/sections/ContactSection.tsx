@@ -18,7 +18,7 @@ const contactActions = [
 export function ContactSection() {
   return (
     <section
-      className="bg-white px-5 py-16 font-body text-[#171717] md:px-8 md:pt-16 md:pb-20"
+      className="bg-white px-5 py-16 font-body text-[#171717] md:px-8 md:pt-28 md:pb-20"
       id="contato"
     >
       <div className="mx-auto max-w-[940px]">

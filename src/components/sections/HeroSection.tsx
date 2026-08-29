@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { CampaignButton } from "@/components/ui/CampaignButton";
+import { SectionDivider } from "@/components/ui/SectionDivider";
 
 export function HeroSection() {
   return (
@@ -52,7 +53,7 @@ export function HeroSection() {
         </div>
       </article>
 
-      <div className="absolute hidden md:block inset-x-0 -bottom-6 z-10 h-[8%] bg-[#1C3183] [clip-path:polygon(0_0,50%_78%,100%_0,100%_100%,0_100%)] md:h-[9.5%]" />
+      <SectionDivider color="blue" position="bottom" />
     </section>
   );
 }
