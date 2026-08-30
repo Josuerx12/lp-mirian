@@ -12,12 +12,12 @@ export function InteriorWorkSection() {
           data-aos="fade-up"
         >
           <div className="max-w-[640px]">
-            <h2 className="font-heading text-[3.2rem] leading-[0.98] font-black tracking-[-0.035em] text-white md:text-[4rem] md:leading-[1.05]">
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.92]">
+            <h2 className="text-[3.2rem] leading-20 font-tusker-4500  text-white md:text-6xl">
+              <span className="block whitespace-nowrap">
                 O interior trabalha antes
               </span>
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.92]">
-                mesmo do sol nascer.
+              <span className="block whitespace-nowrap">
+                mesmo <b className="font-tusker-5800">do sol nascer.</b>
               </span>
             </h2>
 

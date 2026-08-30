@@ -21,7 +21,7 @@ export function ContactSection() {
       className="bg-white px-5 py-16 font-body text-[#171717] md:px-8 md:pt-28 md:pb-20"
       id="contato"
     >
-      <div className="mx-auto max-w-[940px]">
+      <div className="mx-auto max-w-276.75">
         <div
           className="grid items-center gap-10 md:grid-cols-[330px_minmax(0,1fr)] md:gap-[76px]"
           data-aos="fade-up"
@@ -36,10 +36,10 @@ export function ContactSection() {
           />
 
           <div className="text-center md:text-left">
-            <h2 className="font-heading text-[3.2rem] leading-[0.94] font-black tracking-[-0.035em] text-[#b72e84] md:text-[3.45rem]">
+            <h2 className="text-[3.2rem] leading-20 text-[#b72e84] md:text-6xl font-tusker-5800">
               Nossa terra tem força.
             </h2>
-            <p className="mt-4 font-heading text-[2.45rem] leading-[0.96] font-black tracking-[-0.025em] text-[#1c3183] md:text-[2.65rem]">
+            <p className="mt-4 font-tusker-5500 text-[2.45rem] leading-10 text-[#1c3183] md:text-4xl">
               Agora precisa transformar essa
               <br className="hidden md:block" /> força em mais representação.
             </p>

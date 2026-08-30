@@ -43,19 +43,17 @@ export function WomenSection() {
           </figure>
 
           <div className="pt-5 md:pt-7">
-            <h2 className="font-heading text-[3.25rem] leading-[1.02] font-black tracking-[-0.035em] text-white md:text-[4rem]">
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.86]">
+            <h2 className="font-tusker-4500 text-[3.25rem] leading-20  text-white md:text-6xl">
+              <span className="block whitespace-nowrap">
                 Uma mulher do interior
               </span>
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.86]">
-                sabe <b className="font-bold">quantas batalhas</b>
+              <span className="block whitespace-nowrap">
+                sabe <b className="font-tusker-5800">quantas batalhas</b>
               </span>
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.86]">
+              <span className="block whitespace-nowrap">
                 existem por trás de cada
               </span>
-              <span className="block origin-left scale-x-[0.84] whitespace-nowrap md:scale-x-[0.86]">
-                conquista.
-              </span>
+              <span className="block whitespace-nowrap">conquista.</span>
             </h2>
 
             <p className="mt-6 max-w-[455px] text-[1rem] leading-[1.28] md:text-[1.12rem]">

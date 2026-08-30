@@ -9,11 +9,11 @@ export function HistorySection() {
       id="mirian"
     >
       <div className="mx-auto max-w-7xl font-body" data-aos="fade-up">
-        <h2 className="mx-auto max-w-[704px] w-full text-center font-heading text-[3rem] leading-[0.9] font-black tracking-[-0.035em] text-white md:text-[5.25rem]">
-          <span className="block md:origin-center md:scale-x-[0.92] md:whitespace-nowrap">
+        <h2 className="mx-auto max-w-[704px] w-full text-center text-[3rem] leading-20 font-black text-white md:text-6xl">
+          <span className="block font-tusker-5500 md:origin-center md:scale-x-[0.92] md:whitespace-nowrap">
             Uma história construída
           </span>
-          <span className="block font-bold">no interior.</span>
+          <span className="block font-tusker-5800">no interior.</span>
         </h2>
 
         <div className="mx-auto mt-10 grid w-full gap-8 md:mt-10 md:grid-cols-[650px_minmax(0,1fr)] md:gap-5">
@@ -62,7 +62,7 @@ export function HistorySection() {
           </p>
         </div>
 
-        <p className="mx-auto mt-12 max-w-[828px] text-center font-heading text-[3.2rem] leading-[0.91] font-black tracking-[-0.03em] text-white/45 md:text-[4.05rem]">
+        <p className="mx-auto mt-12 max-w-[828px] text-center font-tusker-5500 text-[3.2rem]  text-white/45 md:text-6xl leading-20">
           Filha do interior. Psicóloga. Empresária. Mãe. Ex-prefeita.
         </p>
       </div>

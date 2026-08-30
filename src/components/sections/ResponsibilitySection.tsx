@@ -8,14 +8,14 @@ export function ResponsibilitySection() {
         data-aos="fade-up"
       >
         <div className="w-full max-w-245.25 text-center">
-          <h2 className="font-heading text-[3.25rem] leading-[0.98] font-black tracking-[-0.035em] md:text-[4rem] md:leading-[1.04]">
+          <h2 className="font-tusker-5800 text-[3.25rem] leading-20 md:text-6xl">
             <span className="block">Ela conhece nossa gente.</span>
             <span className="block md:hidden">
               Ela conhece a
               <br />
               responsabilidade de fazer.
             </span>
-            <span className="hidden whitespace-nowrap md:block">
+            <span className="hidden whitespace-nowrap font-tusker-4500 md:block">
               Ela conhece a responsabilidade de fazer.
             </span>
           </h2>
@@ -52,7 +52,7 @@ export function ResponsibilitySection() {
           >
             “
           </span>
-          <p className="max-w-245.25 text-[3rem] leading-[0.98] font-black tracking-[-0.025em] md:text-[4rem] md:leading-[1.04]">
+          <p className="max-w-245.25 text-[3rem] leading-20 md:text-6xl font-tusker-5500">
             Não quero me afastar da nossa gente. Quero estar mais perto de onde
             as decisões que mudam a <br />
             nossa vida são tomadas.

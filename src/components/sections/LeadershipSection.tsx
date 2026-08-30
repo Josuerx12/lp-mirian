@@ -26,11 +26,13 @@ export function LeadershipSection() {
         className="relative z-10 mx-auto max-w-7xl text-center"
         data-aos="fade-up"
       >
-        <h2 className="mx-auto w-full font-heading text-[3.15rem] leading-[0.9] font-black tracking-[-0.035em] md:w-[720px]">
-          <span className="block md:origin-center md:scale-x-[0.76] md:whitespace-nowrap md:text-[4.25rem]">
+        <h2 className="mx-auto w-full text-[3.15rem] font-tusker-5500 leading-20 md:w-[720px] md:text-6xl">
+          <span className="block md:origin-center md:scale-x-[0.76] md:whitespace-nowrap ">
             Quem já governou conhece o
           </span>
-          <span className="block md:text-[4.25rem]">peso de cada decisão.</span>
+          <span className="block">
+            peso de <b className="font-tusker-5800">cada decisão.</b>
+          </span>
         </h2>
         <p className="mx-auto mt-4 max-w-[520px] text-[1.08rem] leading-[1.25] font-extrabold md:text-[1.25rem]">
           Entre 2013 e 2016, Mirian foi prefeita de Porciúncula.
@@ -61,7 +63,13 @@ export function LeadershipSection() {
                 }`}
                 key={card.title}
               >
-                <Icon className="mb-7 size-12" strokeWidth={1.55} />
+                <Image
+                  src={card.icon}
+                  alt={card.title}
+                  className="mb-4"
+                  width="50"
+                  height="50"
+                />
                 <h3 className="text-[1.15rem] font-extrabold">{card.title}</h3>
                 <p className="mt-3 text-[0.91rem] leading-[1.2]">
                   {card.description}
@@ -71,15 +79,15 @@ export function LeadershipSection() {
           })}
         </div>
 
-        <div className="mx-auto mt-15 flex max-w-[815px] items-start text-left">
+        <div className="mx-auto mt-15 flex max-w-[931px] font-tusker-5500 items-start text-left">
           <span
             aria-hidden="true"
-            className="hidden w-[165px] shrink-0 font-heading text-[13rem] leading-[0.5] font-black tracking-[-0.08em] text-white/25 md:block"
+            className="hidden shrink-0 text-[13rem] leading-20 text-white/25 md:block"
           >
             “
           </span>
           <div className="min-w-0 flex-1">
-            <blockquote className="font-heading text-[3.5rem] leading-[0.92] font-black tracking-[-0.035em] text-white/35 md:text-[4.3rem]">
+            <blockquote className="text-[3.5rem] leading-20 text-white/35 md:text-6xl">
               Governar me ensinou que por trás de cada decisão existe uma pessoa
               esperando uma resposta.
             </blockquote>

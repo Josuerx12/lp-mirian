@@ -17,9 +17,9 @@ export function OpportunitiesSection() {
         className="rotate-180 -bottom-16"
       />
       <div className="mx-auto max-w-7xl" data-aos="fade-up">
-        <h2 className="mx-auto max-w-204.75 text-center font-heading text-3xl font-extrabold tracking-[-0.035em] md:text-6xl">
+        <h2 className="mx-auto max-w-204.75 text-center font-tusker-5800 text-3xl font-extrabold leading-20 md:text-6xl">
           Experiência para defender
-          <span className="block font-medium">
+          <span className="block font-tusker-5500">
             aquilo que realmente importa.
           </span>
         </h2>

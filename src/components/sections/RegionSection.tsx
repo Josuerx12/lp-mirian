@@ -48,8 +48,8 @@ export function RegionSection() {
           </figure>
 
           <div className="text-left text-[1rem] leading-[1.28] text-white md:pt-5 md:text-[1.03rem]">
-            <h2 className="font-heading text-[3.3rem] leading-[0.9] font-black tracking-[-0.035em] text-white md:origin-left md:scale-x-[0.84] md:whitespace-nowrap md:text-[3.6rem]">
-              Porciúncula é sua raiz.
+            <h2 className="font-tusker-5500 text-[3.3rem] text-white md:origin-left md:scale-x-[0.84] md:whitespace-nowrap md:text-[3.6rem]">
+              Porciúncula é sua <b className="font-tusker-5800">raiz.</b>
             </h2>
             <p className="mt-4 text-[1.2rem] leading-tight font-extrabold md:text-[1.35rem]">
               O interior é uma causa maior.

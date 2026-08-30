@@ -19,12 +19,12 @@ export function HeroSection() {
             width={639}
           />
 
-          <h1 className="mt-4 w-full text-center font-heading text-[2.55rem] leading-[0.9] font-black tracking-[-0.035em] text-white md:mt-3 md:w-[142%] md:text-left md:text-[3.1rem]">
-            <span className="block origin-center scale-x-[0.95] whitespace-nowrap md:origin-left md:scale-x-[0.74]">
+          <h1 className="mt-4 w-full text-center leading-20 text-[2.55rem]  font-black text-white md:mt-3 md:w-[142%] md:text-left md:text-6xl">
+            <span className="font-tusker-6800 block origin-center scale-x-[0.95] whitespace-nowrap md:origin-left md:scale-x-[0.74]">
               Nossa terra tem{" "}
               <em className="not-italic text-[#e56ac4]">força.</em>
             </span>
-            <span className="block origin-center scale-x-[0.74] whitespace-nowrap md:origin-left">
+            <span className="block font-tusker-5500 origin-center scale-x-[0.74] whitespace-nowrap md:origin-left">
               Experiência de quem já fez.
             </span>
           </h1>

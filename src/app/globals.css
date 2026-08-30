@@ -1,8 +1,72 @@
 @import "tailwindcss";
 
+@font-face {
+  font-family: "MADE TOMMY";
+  src: url("/fonts/made/MADE TOMMY Regular_PERSONAL USE.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MADE TOMMY";
+  src: url("/fonts/made/MADE TOMMY Medium_PERSONAL USE.otf")
+    format("opentype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "MADE TOMMY";
+  src: url("/fonts/made/MADE TOMMY Bold_PERSONAL USE.otf") format("opentype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tusker Grotesk 4500";
+  src: url("/fonts/turek/TuskerGrotesk-4500Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tusker Grotesk 5500";
+  src: url("/fonts/turek/TuskerGrotesk-5500Medium.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tusker Grotesk 5800";
+  src: url("/fonts/turek/TuskerGrotesk-5800Super.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Tusker Grotesk 6800";
+  src: url("/fonts/turek/TuskerGrotesk-6800Super.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+}
+
 @theme {
-  --font-body: "MADE TOMMY", sans-serif;
-  --font-heading: "Tusker Grotesk", sans-serif;
+  --font-made-tommy: "MADE TOMMY", sans-serif;
+  --font-tusker-4500: "Tusker Grotesk 4500", sans-serif;
+  --font-tusker-5500: "Tusker Grotesk 5500", sans-serif;
+  --font-tusker-5800: "Tusker Grotesk 5800", sans-serif;
+  --font-tusker-6800: "Tusker Grotesk 6800", sans-serif;
+
+  --font-body: var(--font-made-tommy);
+  --font-heading: var(--font-tusker-5800);
 }
 
 * {
@@ -18,7 +82,8 @@ body {
   margin: 0;
   background: #c62b78;
   color: #ffffff;
-  font-family: var(--font-body);
+  font-family: var(--font-made-tommy);
+  font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
