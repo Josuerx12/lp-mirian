@@ -15,12 +15,12 @@ export function WomenSection() {
       id="mulheres"
     >
       <SectionDivider color="pink" position="top" inverted />
-      <div className="mx-auto flex justify-center max-w-7xl">
+      <div className="mx-auto flex max-w-7xl justify-center">
         <div
-          className="mx-auto grid items-start gap-10 md:grid-cols-[469px_minmax(0,1fr)] md:gap-10"
+          className="mx-auto grid w-full items-start gap-10 lg:grid-cols-[minmax(320px,469px)_minmax(0,1fr)] lg:gap-10"
           data-aos="fade-up"
         >
-          <figure className="relative mb-22 w-full md:mb-0">
+          <figure className="relative mx-auto mb-22 w-full max-w-[469px] lg:mb-0">
             <div className="relative aspect-[469/684] overflow-hidden rounded-[18px]">
               <Image
                 alt="Mirian Porto"
@@ -42,18 +42,18 @@ export function WomenSection() {
             />
           </figure>
 
-          <div className="pt-5 md:pt-7">
-            <h2 className="font-tusker-4500 text-[3.25rem] leading-20  text-white md:text-6xl">
-              <span className="block whitespace-nowrap">
+          <div className="mx-auto w-full max-w-[640px] pt-5 md:pt-7 lg:mx-0">
+            <h2 className="font-tusker-4500 text-[clamp(2.65rem,13vw,3.25rem)] leading-[1.05] text-white md:text-6xl md:leading-[1.05]">
+              <span className="block xl:whitespace-nowrap">
                 Uma mulher do interior
               </span>
-              <span className="block whitespace-nowrap">
+              <span className="block xl:whitespace-nowrap">
                 sabe <b className="font-tusker-5800">quantas batalhas</b>
               </span>
-              <span className="block whitespace-nowrap">
+              <span className="block xl:whitespace-nowrap">
                 existem por trás de cada
               </span>
-              <span className="block whitespace-nowrap">conquista.</span>
+              <span className="block xl:whitespace-nowrap">conquista.</span>
             </h2>
 
             <p className="mt-6 max-w-[455px] text-[1rem] leading-[1.28] md:text-[1.12rem]">

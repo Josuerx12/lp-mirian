@@ -3,20 +3,20 @@ import Image from "next/image";
 export function InteriorWorkSection() {
   return (
     <section
-      className="relative isolate overflow-hidden bg-[#071a55] bg-[url('/assets/mobile/BG6.webp')] bg-cover bg-center px-5 py-20 font-body text-white md:bg-[url('/assets/web/BG6.webp')] md:px-8 md:py-24 flex items-center lg:min-h-screen lg:py-0"
+      className="relative isolate flex items-center overflow-hidden bg-[#071a55] bg-[url('/assets/mobile/BG6.webp')] bg-cover bg-center px-5 py-20 font-body text-white md:bg-[url('/assets/web/BG6.webp')] md:px-8 md:py-24 lg:min-h-screen lg:py-0"
       id="interior"
     >
       <div className="relative z-10 mx-auto max-w-7xl">
         <div
-          className="mx-auto grid items-center gap-14 md:grid-cols-[1fr_1.05fr] md:gap-16 lg:pt-[5%]"
+          className="mx-auto grid items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)] lg:gap-12 lg:pt-[5%] xl:gap-16"
           data-aos="fade-up"
         >
           <div className="max-w-[640px]">
-            <h2 className="text-[3.2rem] leading-20 font-tusker-4500  text-white md:text-6xl">
-              <span className="block whitespace-nowrap">
+            <h2 className="font-tusker-4500 text-[clamp(2.65rem,13vw,3.2rem)] leading-[1.05] text-white md:text-6xl md:leading-[1.05]">
+              <span className="block xl:whitespace-nowrap">
                 O interior trabalha antes
               </span>
-              <span className="block whitespace-nowrap">
+              <span className="block xl:whitespace-nowrap">
                 mesmo <b className="font-tusker-5800">do sol nascer.</b>
               </span>
             </h2>

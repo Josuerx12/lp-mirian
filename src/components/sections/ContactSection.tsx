@@ -9,7 +9,7 @@ const contactActions = [
   },
   {
     label: "Fale com a campanha no WhatsApp",
-    href: "https://wa.me/",
+    href: "http://wa.me/5522999755333",
     className: "bg-[#26388d] hover:bg-[#1f307d]",
     icon: "/assets/icons/wpp.svg",
   },

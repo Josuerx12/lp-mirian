@@ -2,13 +2,13 @@ import { SectionDivider } from "../ui/SectionDivider";
 
 export function ResponsibilitySection() {
   return (
-    <section className="overflow-visible min-h-screen relative bg-[url('/assets/mobile/BG8.webp')] bg-cover px-6 pt-[108%] pb-20 font-body text-white md:min-h-[clamp(850px,68.75vw,1080px)] md:bg-[url('/assets/web/BG8.webp')] md:px-8 md:pt-[7.5%] md:pb-16">
+    <section className="relative min-h-screen overflow-visible bg-[#d00c76] bg-[url('/assets/mobile/BG8.webp')] bg-[length:100%_auto] bg-top bg-no-repeat px-6 pb-20 font-body text-white md:min-h-[clamp(850px,68.75vw,1080px)] md:bg-[url('/assets/web/BG8.webp')] md:bg-cover md:px-8 md:pt-[7.5%] md:pb-16">
       <div
-        className="mx-auto flex max-w-7xl flex-col items-center"
+        className="mx-auto flex max-w-7xl flex-col items-center pt-[120%] md:pt-0"
         data-aos="fade-up"
       >
         <div className="w-full max-w-245.25 text-center">
-          <h2 className="font-tusker-5800 text-[3.25rem] leading-20 md:text-6xl">
+          <h2 className="font-tusker-5800 text-[clamp(2.65rem,13vw,3.25rem)] leading-[1.05] md:text-6xl md:leading-20">
             <span className="block">Ela conhece nossa gente.</span>
             <span className="block md:hidden">
               Ela conhece a
@@ -52,9 +52,9 @@ export function ResponsibilitySection() {
           >
             “
           </span>
-          <p className="max-w-245.25 text-[3rem] leading-20 md:text-6xl font-tusker-5500">
+          <p className="max-w-245.25 font-tusker-5500 text-[clamp(2.5rem,12vw,3rem)] leading-[1.05] md:text-6xl md:leading-20">
             Não quero me afastar da nossa gente. Quero estar mais perto de onde
-            as decisões que mudam a <br />
+            as decisões que mudam a <br className="hidden md:block" />
             nossa vida são tomadas.
           </p>
         </blockquote>
